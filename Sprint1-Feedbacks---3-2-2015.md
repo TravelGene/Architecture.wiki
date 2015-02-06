@@ -1,0 +1,7 @@
+- under 13 can't sign up
+- weather condition in calendar
+- divide into business man and casual travelers
+- for business man, travel transportation (getting the loved seats, airlines, airports etc.)
+- something like tripit, read email
+- how to identify similar people? (not publicly, but privately)
+- do a questionnaire first when sign in (basic information to learn from!)
